@@ -1,0 +1,1065 @@
+body {
+    overflow-x: hidden;
+}
+
+.menu-toggle {
+    display: none;
+    background: var(--primary-color);
+    color: var(--white-color);
+    border: none;
+    width: 46px;
+    height: 46px;
+    border-radius: 6px;
+    font-size: 22px;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (max-width: 1200px) {
+
+    nav .infoNav,
+    nav .downNav {
+        padding: 0 5%;
+    }
+
+    nav .infoNav {
+        font-size: 13px;
+    }
+
+    nav .topNav {
+        padding: 28px 5%;
+    }
+
+    nav .topNav > a img {
+        width: 200px;
+    }
+
+    .search-box {
+        width: 200px;
+        height: 46px;
+    }
+
+    .search-box .search-btn {
+        width: 48px;
+    }
+
+    nav .topNav .process {
+        gap: 25px;
+        margin-left: 0;
+    }
+
+    nav .topNav .process .icon i {
+        font-size: 28px;
+    }
+
+    nav .topNav .process .item h3 {
+        font-size: 16px;
+    }
+
+    nav .topNav .process .item p {
+        font-size: 13px;
+    }
+
+    nav .downNav .category-menu button {
+        width: 260px;
+        font-size: 18px;
+        gap: 18px;
+        padding-left: 22px;
+    }
+
+    nav .downNav .links > ul {
+        margin-left: 10px;
+    }
+
+    nav .downNav ul li > a {
+        padding: 0 16px;
+        font-size: 15px;
+    }
+
+    nav .downNav .ask {
+        font-size: 13px;
+    }
+
+    header .hero-row {
+        padding: 55px 6% 60px;
+    }
+
+    header .hero-cream {
+        left: 6%;
+    }
+
+    .need {
+        padding: 70px 8%;
+    }
+
+    .need .featured-card .product-img {
+        width: 100%;
+        height: 340px;
+    }
+
+    .Vitamins .vitamins-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .supplements-content h2 {
+        font-size: 42px;
+    }
+
+    .footer .footer-top {
+        padding: 70px 6% 60px;
+        gap: 30px;
+    }
+
+    .contact-details-grid {
+        gap: 40px;
+    }
+
+    .ask-page-grid,
+    .faq-page-grid {
+        gap: 35px;
+    }
+
+    .shop-page {
+        padding: 60px 5% 80px;
+    }
+
+    .shop-page .shop-layout {
+        grid-template-columns: 220px 1fr;
+        gap: 30px;
+    }
+
+    .shop-page .shop-grid {
+        gap: 20px;
+    }
+
+    .shop-page .small-card .product-img {
+        width: 100%;
+    }
+}
+
+@media (max-width: 992px) {
+
+    nav .infoNav {
+        font-size: 12px;
+    }
+
+    nav .infoNav p {
+        display: none;
+    }
+
+    nav .topNav {
+        padding: 22px 5%;
+    }
+
+    nav .topNav > a img {
+        width: 170px;
+    }
+
+    .search-box {
+        width: 170px;
+        height: 42px;
+    }
+
+    .search-box input {
+        padding: 0 14px;
+        font-size: 14px;
+    }
+
+    .search-box .search-btn {
+        width: 44px;
+        font-size: 17px;
+    }
+
+    nav .topNav .process {
+        gap: 22px;
+    }
+
+    nav .topNav .process .item > div:last-child {
+        display: none;
+    }
+
+    nav .topNav .process .icon i {
+        font-size: 26px;
+    }
+
+    nav .topNav .process .icon span {
+        width: 22px;
+        height: 22px;
+        font-size: 13px;
+    }
+
+    nav .downNav {
+        height: 54px;
+    }
+
+    nav .downNav .category-menu button {
+        width: 200px;
+        font-size: 16px;
+        gap: 14px;
+        padding-left: 18px;
+    }
+
+    nav .downNav .category-menu button i {
+        font-size: 18px;
+    }
+
+    nav .downNav ul li > a {
+        padding: 0 12px;
+        font-size: 14px;
+    }
+
+    nav .downNav .ask {
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+
+    .dropdown.mega {
+        left: 5%;
+        right: 5%;
+        width: 90%;
+        grid-template-columns: repeat(4, 1fr);
+        padding: 25px;
+        gap: 15px;
+    }
+
+    .dropdown.mega .mega-img {
+        display: none;
+    }
+
+    header.main-slider .slide-item {
+        min-height: 600px;
+    }
+
+    header .hero-row {
+        min-height: 640px;
+    }
+
+    header .best p {
+        font-size: 18px;
+    }
+
+    header .hero-cream {
+        transform: scale(0.85);
+        transform-origin: left bottom;
+    }
+
+    header.main-slider .hero-arrow {
+        width: 70px;
+        height: 70px;
+    }
+
+    header.main-slider .hero-prev {
+        left: 10px;
+    }
+
+    header.main-slider .hero-next {
+        right: 10px;
+    }
+
+    .need {
+        padding: 60px 6%;
+    }
+
+    .need .need-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .need .section-head h2 {
+        font-size: 34px;
+    }
+
+    .need .small-card .product-img,
+    .Vitamins .small-card .product-img,
+    .Cold .small-card .product-img {
+        width: 100%;
+    }
+
+    .Vitamins {
+        padding: 60px 5%;
+    }
+
+    .Vitamins .vitamins-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .Cold {
+        padding: 60px 5%;
+    }
+
+    .supplements-banner {
+        grid-template-columns: 1fr;
+    }
+
+    .supplements-box {
+        padding: 60px 6%;
+    }
+
+    .supplements-content {
+        max-width: 100%;
+    }
+
+    .supplements-media {
+        height: 360px;
+    }
+
+    .top-selling {
+        padding: 60px 5%;
+    }
+
+    .top-selling-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ask-ph {
+        padding: 100px 20px;
+    }
+
+    .ask-ph h2 {
+        font-size: 38px;
+    }
+
+    .footer .footer-top {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer .footer-col h3 {
+        font-size: 24px;
+    }
+
+    .footer .footer-col p,
+    .footer .contact-list a,
+    .footer .service a {
+        font-size: 16px;
+    }
+
+    .about-title {
+        padding: 20px 5%;
+    }
+
+    .about-page {
+        padding: 50px 5% 80px;
+    }
+
+    .about-page .about-layout {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+    .about-page .side-banner {
+        max-width: 420px;
+    }
+
+    .contact-map-section {
+        padding: 40px 5% 50px;
+    }
+
+    .contact-map-box {
+        height: 380px;
+    }
+
+    .contact-details-section {
+        padding: 30px 5% 70px;
+    }
+
+    .contact-details-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .ask-page-section {
+        padding: 50px 5% 70px;
+    }
+
+    .ask-page-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ask-promo-banner {
+        width: 100%;
+        max-width: 520px;
+    }
+
+    .faq-page-section {
+        padding: 50px 5% 70px;
+    }
+
+    .faq-page-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .faq-promo-banner {
+        width: 100%;
+        max-width: 480px;
+    }
+
+    .reviews-page-section {
+        padding: 60px 5% 70px;
+    }
+
+    .reviews-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .shop-page .shop-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .shop-page .shop-sidebar {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+        align-items: start;
+    }
+
+    .shop-page .shop-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 850px) {
+
+    nav .downNav .category-menu button {
+        width: 60px;
+        padding: 0;
+        justify-content: center;
+    }
+
+    nav .downNav .category-menu button span {
+        display: none;
+    }
+
+    .category-dropdown {
+        width: 260px;
+    }
+
+    nav .downNav .links > ul {
+        margin-left: 0;
+    }
+
+    nav .downNav ul li > a {
+        padding: 0 10px;
+        font-size: 13px;
+    }
+
+    nav .downNav .ask {
+        font-size: 11px;
+        letter-spacing: 0.5px;
+    }
+}
+
+@media (max-width: 750px) {
+
+  
+
+    nav .infoNav,
+    nav .topNav .search-box,
+    nav .topNav .process,
+    nav .downNav .category-menu {
+        display: none;
+    }
+
+    nav .topNav {
+        padding: 15px 5%;
+    }
+
+    nav .topNav > a img {
+        width: 160px;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    nav .downNav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        height: auto;
+        padding: 0;
+        flex-direction: column;
+        align-items: stretch;
+        z-index: 999;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        max-height: 80vh;
+        overflow-y: auto;
+    }
+
+    nav .downNav.open {
+        display: flex;
+    }
+
+    nav .downNav .links,
+    nav .downNav .links > ul {
+        flex-direction: column;
+        align-items: stretch;
+        height: auto;
+        width: 100%;
+        margin-left: 0;
+    }
+
+    nav .downNav ul li {
+        flex-direction: column;
+        align-items: stretch;
+        height: auto;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+    }
+
+    nav .downNav ul li > a {
+        height: auto;
+        padding: 14px 5%;
+        font-size: 16px;
+    }
+
+    nav .downNav ul li > a::after {
+        display: none;
+    }
+
+    nav .downNav ul li > .dropdown.two,
+    nav .downNav ul li > .dropdown.mega {
+        display: none;
+    }
+
+    nav .downNav ul li > .dropdown.two {
+        position: static;
+        width: 100%;
+        visibility: visible;
+        opacity: 1;
+        box-shadow: none;
+        padding: 8px 5%;
+    }
+
+    nav .downNav ul li.open > .dropdown.two {
+        display: block;
+    }
+
+    nav .dropdown.two div.sub > .sub-dropdown {
+        position: static !important;
+        width: 100%;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        box-shadow: none;
+        padding: 4px 0 4px 18px;
+    }
+
+    nav .downNav .ask {
+        display: block;
+        text-align: center;
+        padding: 14px 5%;
+        font-size: 14px;
+        background: var(--primary-color);
+    }
+
+    nav .downNav .ask:hover {
+        padding: 14px 5%;
+    }
+
+    header.main-slider .slide-item {
+        min-height: 560px;
+    }
+
+    header .hero-row {
+        min-height: 600px;
+        padding: 40px 5% 50px;
+    }
+
+    header .best p {
+        font-size: 17px;
+    }
+
+    header .hero-cream {
+        left: 4%;
+        transform: scale(0.7);
+    }
+
+    header.main-slider .hero-arrow {
+        width: 46px;
+        height: 46px;
+        font-size: 16px;
+    }
+
+    .btn {
+        height: 46px;
+        padding: 0 28px;
+    }
+
+    .section-head {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .section-head h2,
+    .need .section-head h2 {
+        font-size: 30px;
+    }
+
+    .need {
+        padding: 50px 5%;
+    }
+
+    .slider {
+        padding: 0 5% 50px;
+    }
+
+    .slider .image {
+        height: 200px;
+    }
+
+    .Cold .cold-slider {
+        padding: 10px 8px;
+    }
+
+    .Cold .cold-slider .slick-slide {
+        padding: 0 10px;
+    }
+
+    .Cold .cold-slider .slick-list {
+        margin: 0;
+    }
+
+    .Cold .cold-prev {
+        left: 0;
+    }
+
+    .Cold .cold-next {
+        right: 0;
+    }
+
+    .supplements-content h2 {
+        font-size: 34px;
+    }
+
+    .supplements-content p {
+        font-size: 16px;
+    }
+
+    .supplements-media {
+        height: 300px;
+    }
+
+    .top-selling-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .filter-tabs {
+        flex-wrap: wrap;
+        gap: 14px;
+    }
+
+    .filter-btn {
+        font-size: 14px;
+    }
+
+    .top-selling-grid .product-img {
+        width: 160px;
+        height: 160px;
+    }
+
+    .ask-ph {
+        padding: 80px 5%;
+    }
+
+    .ask-ph h2 {
+        font-size: 32px;
+    }
+
+    .ask-ph p {
+        font-size: 17px;
+    }
+
+    .footer .footer-top {
+        padding: 55px 5% 45px;
+    }
+
+    .footer .footer-bottom {
+        padding: 0 5%;
+        font-size: 14px;
+    }
+
+    .side-btns {
+        width: 50px;
+    }
+
+    .side-btns .label {
+        display: none;
+    }
+
+    .side-btns a {
+        gap: 0;
+        justify-content: center;
+    }
+
+    .related-panel {
+        width: 280px;
+        padding: 20px 20px 0;
+    }
+
+    .side-btns.open {
+        right: 280px;
+    }
+
+    .to-top {
+        right: 15px;
+        width: 44px;
+        height: 44px;
+        font-size: 18px;
+    }
+
+    .about-page .about-main h3 {
+        font-size: 26px;
+    }
+
+    .about-page .about-main p {
+        font-size: 16px;
+    }
+
+    .contact-map-box {
+        height: 320px;
+    }
+
+    .contact-form-col h2 {
+        font-size: 28px;
+    }
+
+    .ask-main-heading {
+        font-size: 28px;
+    }
+
+    .ask-promo-banner .side-banner-text {
+        left: 30px;
+        top: 80px;
+    }
+
+    .ask-promo-banner .side-banner-text h4 {
+        font-size: 24px;
+    }
+
+ 
+    .faq-intro-heading {
+        font-size: 26px;
+    }
+
+    .faq-question {
+        font-size: 17px;
+        padding: 18px 6px;
+    }
+
+    .review-content h3 {
+        font-size: 21px;
+    }
+
+    .shop-page {
+        padding: 50px 5% 70px;
+    }
+
+    .shop-page .shop-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .shop-page .shop-toolbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .shop-page .shop-toolbar select {
+        width: 200px;
+        height: 48px;
+        font-size: 15px;
+    }
+
+    .shop-page .shop-toolbar p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    nav .topNav > a img {
+        width: 140px;
+    }
+
+    .menu-toggle {
+        width: 42px;
+        height: 42px;
+        font-size: 20px;
+    }
+
+    nav .downNav ul li > a {
+        font-size: 15px;
+    }
+
+    header .hero-row {
+        min-height: 560px;
+    }
+
+    header .hero-cream {
+        transform: scale(0.55);
+    }
+
+    header .best p {
+        font-size: 16px;
+    }
+
+    .top-selling-grid .product-card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .top-selling-grid .product-img {
+        width: 100%;
+    }
+
+    .top-selling-grid .extra-actions,
+    .top-selling-grid .price {
+        justify-content: center;
+    }
+
+    .supplements-content h2 {
+        font-size: 30px;
+    }
+
+    .footer .footer-top {
+        grid-template-columns: 1fr;
+    }
+
+    .footer .footer-bottom {
+        flex-direction: column;
+        height: auto;
+        padding: 15px 5%;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .about-page .about-two-imgs {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-map-box {
+        height: 280px;
+    }
+
+    .ask-question-form .ask-row-two {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .shop-page .shop-sidebar {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+
+    nav .topNav {
+        padding: 12px 4%;
+    }
+
+    nav .topNav > a img {
+        width: 120px;
+    }
+
+    .menu-toggle {
+        width: 38px;
+        height: 38px;
+        font-size: 18px;
+    }
+
+    nav .downNav ul li > a {
+        padding: 12px 4%;
+    }
+
+    header.main-slider .slide-item {
+        min-height: 520px;
+    }
+
+    header .hero-row {
+        min-height: 520px;
+    }
+
+    header .best h1 {
+        font-size: 34px;
+    }
+
+    header .best p {
+        font-size: 15px;
+    }
+
+    header .hero-cream {
+        transform: scale(0.45);
+    }
+
+    header.main-slider .hero-arrow {
+        width: 38px;
+        height: 38px;
+    }
+
+    .section-head h2,
+    .need .section-head h2 {
+        font-size: 26px;
+    }
+
+    .need .sub-products-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .need .featured-card .product-img {
+        height: 260px;
+    }
+
+    .need .featured-card .product-info h3 {
+        font-size: 21px;
+    }
+
+    .Vitamins .vitamins-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .supplements-media {
+        height: 240px;
+    }
+
+    .ask-ph h2 {
+        font-size: 28px;
+    }
+
+    .related-panel {
+        width: 260px;
+    }
+
+    .side-btns.open {
+        right: 260px;
+    }
+
+    .cart-sidebar {
+        width: 85%;
+    }
+
+    .contact-branches-col {
+        grid-template-columns: 1fr;
+    }
+
+    .ask-promo-banner .side-banner-text {
+        left: 25px;
+        top: 55px;
+    }
+
+    .ask-promo-banner .side-banner-text h4 {
+        font-size: 21px;
+    }
+
+    .faq-question {
+        font-size: 15px;
+    }
+
+    .faq-answer-inner img {
+        width: 80px;
+        height: 95px;
+    }
+
+    .review-card {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .review-side {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .shop-page .shop-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .shop-page .shop-toolbar select {
+        width: 100%;
+    }
+}
+
+@media (max-width: 360px) {
+    nav .topNav > a img {
+        width: 105px;
+    }
+
+    header .best h1 {
+        font-size: 30px;
+    }
+
+    header .hero-cream {
+        transform: scale(0.38);
+    }
+}
+
+
+@media (max-width: 992px) {
+    .ask-promo-banner img {
+        height: 460px;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .ask-promo-banner::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 55%;
+        background: linear-gradient(to top, rgba(0, 0, 0, 0.55), transparent);
+        z-index: 1;
+    }
+
+    .ask-promo-banner .side-banner-text {
+        top: auto;
+        bottom: 30px;
+        left: 30px;
+        align-items: flex-start;
+    }
+
+    .ask-promo-banner .side-banner-text h4 {
+        text-align: left;
+        font-size: 26px;
+        margin-bottom: 10px;
+    }
+}
+
+@media (max-width: 750px) {
+    .ask-promo-banner img {
+        height: 400px;
+    }
+
+    .ask-promo-banner .side-banner-text {
+        top: auto;
+        bottom: 25px;
+        left: 25px;
+    }
+
+    .ask-promo-banner .side-banner-text h4 {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .ask-promo-banner img {
+        height: 320px;
+    }
+
+    .ask-promo-banner .side-banner-text {
+        top: auto;
+        bottom: 20px;
+        left: 20px;
+    }
+
+    .ask-promo-banner .side-banner-text h4 {
+        font-size: 21px;
+    }
+
+    .ask-promo-banner .side-banner-text a {
+        font-size: 13px;
+    }
+}
